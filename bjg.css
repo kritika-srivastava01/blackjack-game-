@@ -1,0 +1,43 @@
+.black {
+  background-color: rgb(15, 103, 15);
+  text-align: center;
+  color: white;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* Heading */
+.jack {
+  color: goldenrod;
+  font-size: 40px;
+  margin-top: 20px;
+}
+
+/* Sub heading */
+.bl {
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+/* Card + Sum (upar neeche) */
+.cs {
+  display: flex;
+  flex-direction: column;   /* 👈 ye main line hai */
+  align-items: center;
+  gap: 8px;                /* spacing between lines */
+  font-size: 18px;
+}
+
+/* Buttons */
+.game, .card {
+  margin: 10px;
+  padding: 10px 20px;
+  background-color: goldenrod;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.game:hover, .card:hover {
+  background-color: orange;
+}
